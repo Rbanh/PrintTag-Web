@@ -29,5 +29,10 @@
   ],
   "textured_plate_temp_initial_layer": [
     "75"
-  ]
+  ],
+  "type": "filament",
+  "filament_settings_id": [
+    "Elegoo PETG Pro"
+  ],
+  "is_custom_defined": "0"
 }

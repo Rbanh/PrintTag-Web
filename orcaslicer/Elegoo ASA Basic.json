@@ -29,5 +29,10 @@
   ],
   "textured_plate_temp_initial_layer": [
     "95"
-  ]
+  ],
+  "type": "filament",
+  "filament_settings_id": [
+    "Elegoo ASA Basic"
+  ],
+  "is_custom_defined": "0"
 }

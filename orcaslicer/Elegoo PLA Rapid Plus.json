@@ -29,5 +29,10 @@
   ],
   "textured_plate_temp_initial_layer": [
     "60"
-  ]
+  ],
+  "type": "filament",
+  "filament_settings_id": [
+    "Elegoo PLA Rapid Plus"
+  ],
+  "is_custom_defined": "0"
 }
