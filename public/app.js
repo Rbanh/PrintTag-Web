@@ -56,8 +56,7 @@ const nfcWriter = {
 
         try {
             if (onProgress) onProgress('reading');
-            if (onProgress) onProgress('writing');
-            await writer.write({ records, signal: this.controller.signal });
+            await writer.write({ records }, { signal: this.controller.signal });
             if (onProgress) onProgress('success');
             this.controller = null;
             return true;
@@ -113,14 +112,14 @@ const app = {
         brand: {
             paletteId: 'brandPalette',
             inputId: 'brandValue',
-            items: ['Generic', 'Bambu Lab', 'Hatchbox', 'eSun', 'Overture', 'SUNLU', 'Polymaker', 'Prusament', 'Snapmaker', 'Jayo'],
+            items: ['Generic', 'Bambu Lab', 'Hatchbox', 'eSun', 'Overture', 'SUNLU', 'Polymaker', 'Prusament', 'Snapmaker', 'Jayo', 'Elegoo'],
             defaultValue: 'Generic',
             customInputId: 'brandInput',
         },
         variant: {
             paletteId: 'variantPalette',
             inputId: 'extendedSubType',
-            items: [{label: 'None', value: ''}, 'Basic', 'Matte', 'SnapSpeed', 'Silk', 'Support', 'HF', '95A', '95A HF'],
+            items: [{label: 'None', value: ''}, 'Basic', 'Matte', 'SnapSpeed', 'Silk', 'Support', 'HF', '95A', '95A HF', 'Plus', 'Rapid Plus', 'Rapid', 'Pro'],
             defaultValue: '',
         },
     },
@@ -214,6 +213,7 @@ const app = {
             this.populateFormats(false);
             // Reset all fields to defaults
             this.populateForm({ format: 'openspool_extended' });
+            document.getElementById('elegooPreset').value = '';
             // Generate new lot number for new tags
             this.randomizeLotNr();
         }

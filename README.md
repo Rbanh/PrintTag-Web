@@ -79,3 +79,13 @@ To be defined
 ## Copyright
 
 © 2025 [paxx12](https://github.com/paxx12/)
+
+## Elegoo presets and Android app
+
+The Elegoo picker fills editable OpenSpool fields. Use the White and Black shortcuts for Rapid PETG on a Snapmaker U1 with extended firmware. Tap Write to NFC, hold one writable NTAG215 or NTAG216 against the phone, and read it back before mounting it on the inside-facing spool flange. On Android the app uses native NFC and works offline. In Chrome the site uses Web NFC.
+
+To build the local APK, run `./android/build.sh` with JDK 17 or newer, Android SDK platform 35 and build-tools 35.0.0. The build uses a local signing key under `~/.local/share/printtag-elegoo`. Keep that key for upgrades. Install using `adb install -r build/android/PrintTag-Elegoo.apk`.
+
+Import the JSON files in [orcaslicer](orcaslicer/) with **File → Import → Import Configs** in OrcaSlicer 2.5.3 and choose **Snapmaker U1 (0.4 nozzle)**. These are printer-specific starting settings for textured PEI based on Orca's built-in presets. The sticker supplies spool metadata and the slicer supplies printing settings. Both Rapid PETG colors use the same preset. Verify the packaging temperature ranges. For Rapid PETG the tag defaults use the US specification.
+
+Temperature ranges from ELEGOO: [PLA Plus](https://www.elegoo.com/products/elegoo-pla-plus-3d-printer-filament-1-75mm-colored-1kg), [Rapid PLA Plus](https://www.elegoo.com/products/elegoo-rapid-pla-plus-filament-1-75mm-colored-1kg), [PLA Matte](https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg), [Rapid PETG](https://us.elegoo.com/products/rapid-petg-filament-1-75mm-colored-1kg), [PETG Pro](https://www.elegoo.com/products/petg-pro-filament-1-75mm-colored-1kg), [ABS](https://ca.elegoo.com/collections/new-arrival-filaments/products/abs-filament-1-75mm-colored-1kg), [ASA](https://www.elegoo.com/products/asa-filament-1-75mm-colored-1kg), [TPU 95A](https://www.elegoo.com/products/tpu-filament-1-75mm-colored-1kg).

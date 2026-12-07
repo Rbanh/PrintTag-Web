@@ -491,6 +491,8 @@
                 <button class="btn-success" onclick="app.setMode('create')" style="padding: 2rem;">
                     ✏️ Create New Tag
                 </button>
+                <button type="button" class="btn btn-secondary" data-rapid-petg="FFFFFF">Rapid PETG White</button>
+                <button type="button" class="btn btn-secondary" data-rapid-petg="000000">Rapid PETG Black</button>
             </div>
         </div>
 
@@ -534,6 +536,13 @@
                     <a href="https://openspool.io/rfid.html" target="_blank">OpenSpool</a>: Simple JSON |
                     <a href="https://specs.openprinttag.org/" target="_blank">OpenPrintTag</a>: Advanced CBOR
                 </small>
+            </div>
+
+            <div class="form-group">
+                <label for="elegooPreset">Elegoo filament preset</label>
+                <select id="elegooPreset">
+                    <option value="">Select a filament</option>
+                </select>
             </div>
 
             <div class="form-group">
@@ -831,6 +840,8 @@
     <script src="openprinttag.js"></script>
     <script src="formats.js"></script>
     <script src="color.js"></script>
+    <script src="android-nfc.js"></script>
     <script src="app.js"></script>
+    <script src="elegoo.js"></script>
 </body>
 </html>
